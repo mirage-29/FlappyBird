@@ -1,18 +1,38 @@
+# Flappy Bird Java
+
+A simple Flappy Bird clone implemented in Java using Swing for GUI.
+
+## Features
+
+- Bird movement with gravity and jump
+- Background and sprite images
+- Keyboard controls (Space to jump)
+
 ## Getting Started
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+1. **Requirements**
+   - Java 8 or higher
 
-## Folder Structure
+2. **Run the Game**
+   - Compile the source files in the `src` folder:
+     ```
+     javac -d bin src/*.java
+     ```
+   - Run the game:
+     ```
+     java -cp bin App
+     ```
 
-The workspace contains two folders by default, where:
+3. **Controls**
+   - Press `Space` to make the bird jump.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Project Structure
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- `src/` - Java source files
+- `bin/` - Compiled classes and images
+- `lib/` - External libraries (if any)
+- `.vscode/` - VS Code settings
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Credits
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Sprites and background images are included in the project.
