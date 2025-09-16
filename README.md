@@ -26,6 +26,8 @@ A simple Flappy Bird clone implemented in Java using Swing for GUI.
 3. **Controls**
    - Press `Space` to make the bird jump.
 
+   - Press 'R' to restart game after GameOver.
+
 ## Project Structure
 
 - `src/` - Java source files
