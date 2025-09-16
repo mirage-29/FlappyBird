@@ -30,7 +30,6 @@ public class flappybird extends JPanel implements ActionListener, KeyListener {
         boolean passed = false;
 
         Pipe(Image img) {
-
             this.img = img;
         }
     }
@@ -135,7 +134,7 @@ public class flappybird extends JPanel implements ActionListener, KeyListener {
         if (gameover) {
             g.drawString("Game Over", boardwidth / 4, boardheight / 2);
             g.drawString("Score: " + (int) score, boardwidth / 3, boardheight / 2 + 50);
-            g.drawString("Press F1 to Restart", boardwidth / 8, boardheight / 2 + 100);
+            g.drawString("Press R to Restart", boardwidth / 8, boardheight / 2 + 100);
         } else {
             g.drawString(String.valueOf((int) score), 10, 32);
         }
@@ -187,7 +186,7 @@ public class flappybird extends JPanel implements ActionListener, KeyListener {
         if (e.getKeyCode() == KeyEvent.VK_SPACE) {
             velocityY = -11;
         }
-        if (gameover && e.getKeyCode() == KeyEvent.VK_F1) {
+        if (gameover && e.getKeyCode() == KeyEvent.VK_R) {
             bird.y = birdy;
             pipes.clear();
             score = 0;
