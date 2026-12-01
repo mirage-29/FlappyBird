@@ -1,0 +1,1116 @@
+
+src\flappybird.java™
+
+flappybirdCLASS
+src\flappybird.java ("
+package
+flappybird"
+isFinalfalse"
+inner classfalse"
+
+isAbstractfalse"ﬁ
+declarationString»<mark class="modifier">public </mark><mark class="modifier">class </mark>flappybird<mark class="modifier"> extends </mark>JPanel<mark class="modifier"><br>implements </mark>ActionListener, KeyListener"
+accesspublic*
+flappybird2E
+flappybird.flappybird()DECLARATION
+src\flappybird.javaD D(2E
+flappybird.placepipes()DECLARATION
+src\flappybird.javac c(2Q
+#flappybird.paintComponent(Graphics)DECLARATION
+src\flappybird.javap p(2G
+flappybird.draw(Graphics)DECLARATION
+src\flappybird.javau u(2A
+flappybird.move()DECLARATION
+src\flappybird.javaç ç(2k
+;flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)DECLARATION
+src\flappybird.java• •(!2W
+'flappybird.actionPerformed(ActionEvent)DECLARATION
+src\flappybird.java≠ ≠(2O
+flappybird.keyPressed(KeyEvent)DECLARATION
+src\flappybird.java∑ ∑(2M
+flappybird.keyTyped(KeyEvent)DECLARATION
+src\flappybird.java« «(2P
+ flappybird.keyReleased(KeyEvent)DECLARATION
+src\flappybird.javaÃ Ã(2L
+flappybird?boardwidth@7.8:7.18DECLARATION
+src\flappybird.java (2M
+flappybird?boardheight@8.8:8.19DECLARATION
+src\flappybird.java (2T
+&flappybird?backgroundImage@11.10:11.25DECLARATION
+src\flappybird.java
+ (2Q
+#flappybird?toppipeImage@12.10:12.22DECLARATION
+src\flappybird.java
+ (2T
+&flappybird?bottompipeImage@13.10:13.25DECLARATION
+src\flappybird.java
+ (2N
+ flappybird?birdImage@14.10:14.19DECLARATION
+src\flappybird.java
+ (2I
+flappybird?pipex@17.8:17.13DECLARATION
+src\flappybird.java (2I
+flappybird?pipey@18.8:18.13DECLARATION
+src\flappybird.java (2M
+flappybird?pipewidth@19.8:19.17DECLARATION
+src\flappybird.java (2N
+ flappybird?pipeheight@20.8:20.18DECLARATION
+src\flappybird.java (2I
+flappybird?birdx@36.8:36.13DECLARATION
+src\flappybird.java$ $(2I
+flappybird?birdy@37.8:37.13DECLARATION
+src\flappybird.java% %(2M
+flappybird?birdwidth@38.8:38.17DECLARATION
+src\flappybird.java& &(2N
+ flappybird?birdheight@39.8:39.18DECLARATION
+src\flappybird.java' '(2H
+flappybird?bird@55.9:55.13DECLARATION
+src\flappybird.java7	 7(2M
+flappybird?velocityX@56.8:56.17DECLARATION
+src\flappybird.java8 8(2M
+flappybird?velocityY@57.8:57.17DECLARATION
+src\flappybird.java9 9(2K
+flappybird?gravity@58.8:58.15DECLARATION
+src\flappybird.java: :(2J
+flappybird?pipes@60.20:60.25DECLARATION
+src\flappybird.java< <(2I
+flappybird?rand@61.11:61.15DECLARATION
+src\flappybird.java= =(2M
+flappybird?gameloop@63.10:63.18DECLARATION
+src\flappybird.java?
+ ?(2T
+&flappybird?PlacePipesTimer@64.10:64.25DECLARATION
+src\flappybird.java@
+ @(2J
+flappybird?score@65.11:65.16DECLARATION
+src\flappybird.javaA A(2M
+flappybird?gameover@66.12:66.20DECLARATION
+src\flappybird.javaB B(2=
+flappybird.PipeDECLARATION
+src\flappybird.java
+ (2=
+flappybird.BirdDECLARATION
+src\flappybird.java)
+ )(27
+ActionListenerEXTEND
+src\flappybird.java2 (@24
+KeyListenerEXTEND
+src\flappybird.javaB (M2/
+JPanelEXTEND
+src\flappybird.java  (&∑
+flappybird.flappybird()CONSTRUCTOR
+src\flappybird.javaD D("\
+declarationStringG<mark class="modifier"> </mark><mark class="method">flappybird</mark>()*
+flappybird2T
+-java.lang.Class.getResource(java.lang.String)CALL
+src\flappybird.javaK3 K(>2B
+java.lang.Object.getClass()CALL
+src\flappybird.javaK( K(02T
+-java.lang.Class.getResource(java.lang.String)CALL
+src\flappybird.javaL0 L(;2B
+java.lang.Object.getClass()CALL
+src\flappybird.javaL% L(-2T
+-java.lang.Class.getResource(java.lang.String)CALL
+src\flappybird.javaM3 M(>2B
+java.lang.Object.getClass()CALL
+src\flappybird.javaM( M(02T
+-java.lang.Class.getResource(java.lang.String)CALL
+src\flappybird.javaN- N(82B
+java.lang.Object.getClass()CALL
+src\flappybird.javaN" N(*2>
+flappybird.placepipes()CALL
+src\flappybird.javaX X(2B
+flappybird.Bird.Bird(Image)CALL
+src\flappybird.javaQ Q(2F
+java.util.ArrayList.ArrayList()CALL
+src\flappybird.javaR R(#2E
+flappybird?boardwidth@7.8:7.18CALL
+src\flappybird.javaF' F(12F
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javaF3 F(>2M
+&flappybird?backgroundImage@11.10:11.25CALL
+src\flappybird.javaK K(2J
+#flappybird?toppipeImage@12.10:12.22CALL
+src\flappybird.javaL L(2M
+&flappybird?bottompipeImage@13.10:13.25CALL
+src\flappybird.javaM M(2G
+ flappybird?birdImage@14.10:14.19CALL
+src\flappybird.javaN N(2A
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaQ Q(2G
+ flappybird?birdImage@14.10:14.19CALL
+src\flappybird.javaQ Q(!2C
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.javaR R(2M
+&flappybird?PlacePipesTimer@64.10:64.25CALL
+src\flappybird.javaU U(2M
+&flappybird?PlacePipesTimer@64.10:64.25CALL
+src\flappybird.java\ \(2F
+flappybird?gameloop@63.10:63.18CALL
+src\flappybird.java^ ^(2F
+flappybird?gameloop@63.10:63.18CALL
+src\flappybird.java_ _(2W
+)flappybird.flappybird()?frame@69.15:69.20DECLARATION
+src\flappybird.javaE E(28
+
+flappybirdRETURN_TYPE
+src\flappybird.javaD D(´
+)flappybird.flappybird()?frame@69.15:69.20VARIABLE
+src\flappybird.javaE E("
+typeJFrame"
+isFinalfalse"}
+declarationStringh<mark class="modifier"> </mark>JFrame <mark class="class-field">frame</mark> = new JFrame("Flappy Bird")*frame2-
+JFrameTYPE
+src\flappybird.javaE E(Ü
+Xflappybird.Anonymous-df22fea2-fb43-488e-bda9-b418b4f08a8d.actionPerformed(ActionEvent)!e	PARAMETER
+src\flappybird.javaW4 W(5"
+typeActionEvent"
+isFinalfalse""
+declarationStringActionEvent e*e22
+ActionEventTYPE
+src\flappybird.javaW( W(3›
+flappybird.placepipes()METHOD
+src\flappybird.javac c("
+isFinalfalse"Ö
+declarationStringp<mark class="modifier">public </mark><mark class="modifier">void</mark> <mark class="method">placepipes</mark>()"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typevoid*
+placepipes2B
+flappybird.Pipe.Pipe(Image)CALL
+src\flappybird.javaf f(2B
+flappybird.Pipe.Pipe(Image)CALL
+src\flappybird.javaj j("2B
+flappybird?pipey@18.8:18.13CALL
+src\flappybird.javad  d(%2G
+ flappybird?pipeheight@20.8:20.18CALL
+src\flappybird.javad( d(22G
+ flappybird?pipeheight@20.8:20.18CALL
+src\flappybird.javadJ d(T2F
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javae e(&2J
+#flappybird?toppipeImage@12.10:12.22CALL
+src\flappybird.javaf  f(,2T
+-flappybird.placepipes()?topPipe@102.13:102.20CALL
+src\flappybird.javag g(2W
+0flappybird.placepipes()?radompipey@100.12:100.22CALL
+src\flappybird.javag g(2C
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.javah h(2T
+-flappybird.placepipes()?topPipe@102.13:102.20CALL
+src\flappybird.javah h(2M
+&flappybird?bottompipeImage@13.10:13.25CALL
+src\flappybird.javaj# j(22W
+0flappybird.placepipes()?bottomPipe@106.13:106.23CALL
+src\flappybird.javak k(2T
+-flappybird.placepipes()?topPipe@102.13:102.20CALL
+src\flappybird.javak k(2G
+ flappybird?pipeheight@20.8:20.18CALL
+src\flappybird.javak# k(-2Y
+2flappybird.placepipes()?openingSpace@101.12:101.24CALL
+src\flappybird.javak0 k(<2C
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.javal l(2W
+0flappybird.placepipes()?bottomPipe@106.13:106.23CALL
+src\flappybird.javal l(2^
+0flappybird.placepipes()?radompipey@100.12:100.22DECLARATION
+src\flappybird.javad d(2`
+2flappybird.placepipes()?openingSpace@101.12:101.24DECLARATION
+src\flappybird.javae e(2[
+-flappybird.placepipes()?topPipe@102.13:102.20DECLARATION
+src\flappybird.javaf f(2^
+0flappybird.placepipes()?bottomPipe@106.13:106.23DECLARATION
+src\flappybird.javaj j(22
+voidRETURN_TYPE
+src\flappybird.javac c(Ô
+0flappybird.placepipes()?radompipey@100.12:100.22VARIABLE
+src\flappybird.javad d("
+typeint"
+isFinalfalse"‰
+declarationStringŒ<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">radompipey</mark> = (<mark class="modifier">int</mark>) (pipey - pipeheight / 4 - Math.random() * (pipeheight / 2))*
+radompipey2*
+intTYPE
+src\flappybird.javad d(2B
+flappybird?pipey@18.8:18.13CALL
+src\flappybird.javad  d(%2G
+ flappybird?pipeheight@20.8:20.18CALL
+src\flappybird.javad( d(22G
+ flappybird?pipeheight@20.8:20.18CALL
+src\flappybird.javadJ d(Tó
+2flappybird.placepipes()?openingSpace@101.12:101.24VARIABLE
+src\flappybird.javae e("
+typeint"
+isFinalfalse"ñ
+declarationStringÄ<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">openingSpace</mark> = boardheight / 4*openingSpace2*
+intTYPE
+src\flappybird.javae e(2F
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javae e(&≈
+-flappybird.placepipes()?topPipe@102.13:102.20VARIABLE
+src\flappybird.javaf f("
+typePipe"
+isFinalfalse"z
+declarationStringe<mark class="modifier"> </mark>Pipe <mark class="class-field">topPipe</mark> = new Pipe(toppipeImage)*topPipe26
+flappybird.PipeTYPE
+src\flappybird.javaf f(2B
+flappybird.Pipe.Pipe(Image)CALL
+src\flappybird.javaf f(2J
+#flappybird?toppipeImage@12.10:12.22CALL
+src\flappybird.javaf  f(,’
+0flappybird.placepipes()?bottomPipe@106.13:106.23VARIABLE
+src\flappybird.javaj j("
+typePipe"
+isFinalfalse"Ä
+declarationStringk<mark class="modifier"> </mark>Pipe <mark class="class-field">bottomPipe</mark> = new Pipe(bottompipeImage)*
+bottomPipe26
+flappybird.PipeTYPE
+src\flappybird.javaj j(2B
+flappybird.Pipe.Pipe(Image)CALL
+src\flappybird.javaj j("2M
+&flappybird?bottompipeImage@13.10:13.25CALL
+src\flappybird.javaj# j(2±
+#flappybird.paintComponent(Graphics)METHOD
+src\flappybird.javap p("
+isFinalfalse"ì
+declarationString~<mark class="modifier">public </mark><mark class="modifier">void</mark> <mark class="method">paintComponent</mark>(Graphics g)"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typevoid*paintComponent2@
+flappybird.draw(Graphics)CALL
+src\flappybird.javar r(2L
+%flappybird.paintComponent(Graphics)!gCALL
+src\flappybird.javaq q(2L
+%flappybird.paintComponent(Graphics)!gCALL
+src\flappybird.javar r(2Q
+%flappybird.paintComponent(Graphics)!g	PARAMETER
+src\flappybird.javap( p()22
+voidRETURN_TYPE
+src\flappybird.javap p( 
+%flappybird.paintComponent(Graphics)!g	PARAMETER
+src\flappybird.javap( p()"
+typeGraphics"
+isFinalfalse"
+declarationString
+Graphics g*g2/
+GraphicsTYPE
+src\flappybird.javap p('‘
+flappybird.draw(Graphics)METHOD
+src\flappybird.javau u("
+isFinalfalse"â
+declarationStringt<mark class="modifier">public </mark><mark class="modifier">void</mark> <mark class="method">draw</mark>(Graphics g)"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typevoid*draw2B
+flappybird.draw(Graphics)!gCALL
+src\flappybird.javaw w(	2M
+&flappybird?backgroundImage@11.10:11.25CALL
+src\flappybird.javaw w(#2E
+flappybird?boardwidth@7.8:7.18CALL
+src\flappybird.javaw+ w(52F
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javaw7 w(B2B
+flappybird.draw(Graphics)!gCALL
+src\flappybird.javay y(	2A
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javay y(2A
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javay$ y((2A
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javay, y(02A
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javay4 y(82A
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javay@ y(D2P
+)flappybird.draw(Graphics)?i@123.17:123.18CALL
+src\flappybird.java{ {(2C
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.java{ {(!2P
+)flappybird.draw(Graphics)?i@123.17:123.18CALL
+src\flappybird.java{* {(+2C
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.java| |(2P
+)flappybird.draw(Graphics)?i@123.17:123.18CALL
+src\flappybird.java|" |(#2B
+flappybird.draw(Graphics)!gCALL
+src\flappybird.java} }(2S
+,flappybird.draw(Graphics)?pipe@124.17:124.21CALL
+src\flappybird.java} }(2S
+,flappybird.draw(Graphics)?pipe@124.17:124.21CALL
+src\flappybird.java}" }(&2S
+,flappybird.draw(Graphics)?pipe@124.17:124.21CALL
+src\flappybird.java}* }(.2S
+,flappybird.draw(Graphics)?pipe@124.17:124.21CALL
+src\flappybird.java}2 }(62S
+,flappybird.draw(Graphics)?pipe@124.17:124.21CALL
+src\flappybird.java}> }(B2S
+,flappybird.draw(Graphics)?pipe@124.17:124.21CALL
+src\flappybird.java~ ~(2F
+flappybird?velocityX@56.8:56.17CALL
+src\flappybird.java~ ~(2D
+flappybird.draw(Graphics)!gCALL
+src\flappybird.javaÇ Ç(	2D
+flappybird.draw(Graphics)!gCALL
+src\flappybird.javaÉ É(	2H
+flappybird?gameover@66.12:66.20CALL
+src\flappybird.javaÑ Ñ(2D
+flappybird.draw(Graphics)!gCALL
+src\flappybird.javaÖ Ö(2G
+flappybird?boardwidth@7.8:7.18CALL
+src\flappybird.javaÖ& Ö(02H
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javaÖ6 Ö(A2D
+flappybird.draw(Graphics)!gCALL
+src\flappybird.javaÜ Ü(2E
+flappybird?score@65.11:65.16CALL
+src\flappybird.javaÜ+ Ü(02G
+flappybird?boardwidth@7.8:7.18CALL
+src\flappybird.javaÜ2 Ü(<2H
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javaÜB Ü(M2D
+flappybird.draw(Graphics)!gCALL
+src\flappybird.javaá á(2G
+flappybird?boardwidth@7.8:7.18CALL
+src\flappybird.javaá/ á(92H
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javaá? á(J2D
+flappybird.draw(Graphics)!gCALL
+src\flappybird.javaâ â(2E
+flappybird?score@65.11:65.16CALL
+src\flappybird.javaâ. â(32G
+flappybird.draw(Graphics)!g	PARAMETER
+src\flappybird.javau u(2W
+)flappybird.draw(Graphics)?i@123.17:123.18DECLARATION
+src\flappybird.java{ {(2Z
+,flappybird.draw(Graphics)?pipe@124.17:124.21DECLARATION
+src\flappybird.java| |(22
+voidRETURN_TYPE
+src\flappybird.javau u(†
+)flappybird.draw(Graphics)?i@123.17:123.18VARIABLE
+src\flappybird.java{ {("
+typeint"
+isFinalfalse"|
+declarationStringg<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">i</mark> = 0*i2*
+intTYPE
+src\flappybird.java{ {(ª
+,flappybird.draw(Graphics)?pipe@124.17:124.21VARIABLE
+src\flappybird.java| |("
+typePipe"
+isFinalfalse"m
+declarationStringX<mark class="modifier"> </mark>Pipe <mark class="class-field">pipe</mark> = pipes.get(i)*pipe26
+flappybird.PipeTYPE
+src\flappybird.java| |(2C
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.java| |(2P
+)flappybird.draw(Graphics)?i@123.17:123.18CALL
+src\flappybird.java|" |(#¿
+flappybird.draw(Graphics)!g	PARAMETER
+src\flappybird.javau u("
+typeGraphics"
+isFinalfalse"
+declarationString
+Graphics g*g2/
+GraphicsTYPE
+src\flappybird.javau u(Ê
+flappybird.move()METHOD
+src\flappybird.javaç ç("
+isFinalfalse"
+declarationStringj<mark class="modifier">public </mark><mark class="modifier">void</mark> <mark class="method">move</mark>()"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typevoid*move2d
+;flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)CALL
+src\flappybird.javaù) ù(72H
+flappybird?velocityY@57.8:57.17CALL
+src\flappybird.javaè è(2F
+flappybird?gravity@58.8:58.15CALL
+src\flappybird.javaè è(2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaê ê(2H
+flappybird?velocityY@57.8:57.17CALL
+src\flappybird.javaê ê(2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaë ë(2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaë ë(2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaí í(2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaí í(2H
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javaí" í(-2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaí0 í(42J
+!flappybird.move()?i@149.17:149.18CALL
+src\flappybird.javaï ï(2E
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.javaï ï(!2J
+!flappybird.move()?i@149.17:149.18CALL
+src\flappybird.javaï* ï(+2E
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.javañ ñ(2J
+!flappybird.move()?i@149.17:149.18CALL
+src\flappybird.javañ" ñ(#2M
+$flappybird.move()?pipe@150.17:150.21CALL
+src\flappybird.javaó ó(2H
+flappybird?velocityX@56.8:56.17CALL
+src\flappybird.javaó ó(2M
+$flappybird.move()?pipe@150.17:150.21CALL
+src\flappybird.javaò ò(2M
+$flappybird.move()?pipe@150.17:150.21CALL
+src\flappybird.javaò  ò($2M
+$flappybird.move()?pipe@150.17:150.21CALL
+src\flappybird.javaò) ò(-2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaò6 ò(:2E
+flappybird?score@65.11:65.16CALL
+src\flappybird.javaô ô(2M
+$flappybird.move()?pipe@150.17:150.21CALL
+src\flappybird.javaö ö(2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaù ù(2H
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.javaù ù(%2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaù8 ù(<2M
+$flappybird.move()?pipe@150.17:150.21CALL
+src\flappybird.javaù> ù(B2H
+flappybird?gameover@66.12:66.20CALL
+src\flappybird.javaû û(2Q
+!flappybird.move()?i@149.17:149.18DECLARATION
+src\flappybird.javaï ï(2T
+$flappybird.move()?pipe@150.17:150.21DECLARATION
+src\flappybird.javañ ñ(24
+voidRETURN_TYPE
+src\flappybird.javaç ç(ú
+!flappybird.move()?i@149.17:149.18VARIABLE
+src\flappybird.javaï ï("
+typeint"
+isFinalfalse"|
+declarationStringg<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">i</mark> = 0*i2,
+intTYPE
+src\flappybird.javaï ï(≥
+$flappybird.move()?pipe@150.17:150.21VARIABLE
+src\flappybird.javañ ñ("
+typePipe"
+isFinalfalse"m
+declarationStringX<mark class="modifier"> </mark>Pipe <mark class="class-field">pipe</mark> = pipes.get(i)*pipe28
+flappybird.PipeTYPE
+src\flappybird.javañ ñ(2E
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.javañ ñ(2J
+!flappybird.move()?i@149.17:149.18CALL
+src\flappybird.javañ" ñ(#†
+;flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)METHOD
+src\flappybird.java• •(!"
+isFinalfalse"◊
+declarationString¡<mark class="modifier">public </mark><mark class="modifier">boolean</mark> <mark class="method">checkcollision</mark>(Bird a<mark class="modifier"><mark class="modifier">,</mark></mark> Pipe b)"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typeboolean*checkcollision2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!aCALL
+src\flappybird.java¶ ¶(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!bCALL
+src\flappybird.java¶ ¶(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!bCALL
+src\flappybird.java¶ ¶(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!aCALL
+src\flappybird.javaß ß(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!aCALL
+src\flappybird.javaß ß(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!bCALL
+src\flappybird.javaß  ß(!2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!aCALL
+src\flappybird.java® ®(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!bCALL
+src\flappybird.java® ®(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!bCALL
+src\flappybird.java® ®(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!aCALL
+src\flappybird.java© ©(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!aCALL
+src\flappybird.java© ©(2f
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!bCALL
+src\flappybird.java©! ©("2k
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!a	PARAMETER
+src\flappybird.java•' •((2k
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!b	PARAMETER
+src\flappybird.java•/ •(027
+booleanRETURN_TYPE
+src\flappybird.java• •(Â
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!a	PARAMETER
+src\flappybird.java•' •(("
+typeBird"
+isFinalfalse"
+declarationStringBird a*a28
+flappybird.BirdTYPE
+src\flappybird.java•" •(&Â
+=flappybird.checkcollision(flappybird.Bird, flappybird.Pipe)!b	PARAMETER
+src\flappybird.java•/ •(0"
+typePipe"
+isFinalfalse"
+declarationStringPipe b*b28
+flappybird.PipeTYPE
+src\flappybird.java•* •(.∂
+'flappybird.actionPerformed(ActionEvent)METHOD
+src\flappybird.java≠ ≠("
+isFinalfalse"∆
+declarationString∞<mark class="annotation">@Override</mark> <br><mark class="modifier">public </mark><mark class="modifier">void</mark> <mark class="method">actionPerformed</mark>(ActionEvent e)"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typevoid*actionPerformed2:
+flappybird.move()CALL
+src\flappybird.javaÆ Æ(2H
+flappybird?gameover@66.12:66.20CALL
+src\flappybird.java∞ ∞(2H
+flappybird?gameloop@63.10:63.18CALL
+src\flappybird.java± ±(2O
+&flappybird?PlacePipesTimer@64.10:64.25CALL
+src\flappybird.java≤ ≤(2W
+)flappybird.actionPerformed(ActionEvent)!e	PARAMETER
+src\flappybird.java≠, ≠(-24
+voidRETURN_TYPE
+src\flappybird.java≠ ≠(€
+)flappybird.actionPerformed(ActionEvent)!e	PARAMETER
+src\flappybird.java≠, ≠(-"
+typeActionEvent"
+isFinalfalse""
+declarationStringActionEvent e*e24
+ActionEventTYPE
+src\flappybird.java≠  ≠(+Ï
+
+flappybird.keyPressed(KeyEvent)METHOD
+src\flappybird.java∑ ∑("
+isFinalfalse"æ
+declarationString®<mark class="annotation">@Override</mark> <br><mark class="modifier">public </mark><mark class="modifier">void</mark> <mark class="method">keyPressed</mark>(KeyEvent e)"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typevoid*
+keyPressed2J
+!flappybird.keyPressed(KeyEvent)!eCALL
+src\flappybird.java∏ ∏(2H
+flappybird?velocityY@57.8:57.17CALL
+src\flappybird.javaπ π(2H
+flappybird?gameover@66.12:66.20CALL
+src\flappybird.javaª ª(2J
+!flappybird.keyPressed(KeyEvent)!eCALL
+src\flappybird.javaª ª(2C
+flappybird?bird@55.9:55.13CALL
+src\flappybird.javaº º(2D
+flappybird?birdy@37.8:37.13CALL
+src\flappybird.javaº º(2E
+flappybird?pipes@60.20:60.25CALL
+src\flappybird.javaΩ Ω(2E
+flappybird?score@65.11:65.16CALL
+src\flappybird.javaæ æ(2H
+flappybird?gameover@66.12:66.20CALL
+src\flappybird.javaø ø(2H
+flappybird?velocityY@57.8:57.17CALL
+src\flappybird.java¿ ¿(2O
+&flappybird?PlacePipesTimer@64.10:64.25CALL
+src\flappybird.java¡ ¡(2H
+flappybird?gameloop@63.10:63.18CALL
+src\flappybird.java¬ ¬(2O
+!flappybird.keyPressed(KeyEvent)!e	PARAMETER
+src\flappybird.java∑$ ∑(%24
+voidRETURN_TYPE
+src\flappybird.java∑ ∑( 
+!flappybird.keyPressed(KeyEvent)!e	PARAMETER
+src\flappybird.java∑$ ∑(%"
+typeKeyEvent"
+isFinalfalse"
+declarationString
+KeyEvent e*e21
+KeyEventTYPE
+src\flappybird.java∑ ∑(#
+flappybird.keyTyped(KeyEvent)METHOD
+src\flappybird.java« «("
+isFinalfalse"º
+declarationString¶<mark class="annotation">@Override</mark> <br><mark class="modifier">public </mark><mark class="modifier">void</mark> <mark class="method">keyTyped</mark>(KeyEvent e)"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typevoid*keyTyped2M
+flappybird.keyTyped(KeyEvent)!e	PARAMETER
+src\flappybird.java«" «(#24
+voidRETURN_TYPE
+src\flappybird.java« «(»
+flappybird.keyTyped(KeyEvent)!e	PARAMETER
+src\flappybird.java«" «(#"
+typeKeyEvent"
+isFinalfalse"
+declarationString
+KeyEvent e*e21
+KeyEventTYPE
+src\flappybird.java« «(!¸
+ flappybird.keyReleased(KeyEvent)METHOD
+src\flappybird.javaÃ Ã("
+isFinalfalse"ø
+declarationString©<mark class="annotation">@Override</mark> <br><mark class="modifier">public </mark><mark class="modifier">void</mark> <mark class="method">keyReleased</mark>(KeyEvent e)"
+isStaticfalse"
+accesspublic"
+
+isAbstractfalse"
+typevoid*keyReleased2P
+"flappybird.keyReleased(KeyEvent)!e	PARAMETER
+src\flappybird.javaÃ% Ã(&24
+voidRETURN_TYPE
+src\flappybird.javaÃ Ã(À
+"flappybird.keyReleased(KeyEvent)!e	PARAMETER
+src\flappybird.javaÃ% Ã(&"
+typeKeyEvent"
+isFinalfalse"
+declarationString
+KeyEvent e*e21
+KeyEventTYPE
+src\flappybird.javaÃ Ã($Ÿ
+flappybird?boardwidth@7.8:7.18VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"à
+declarationStrings<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">boardwidth</mark> = 360;"
+isStaticfalse"
+accesspackage_private*
+boardwidth2*
+intTYPE
+src\flappybird.java (‹
+flappybird?boardheight@8.8:8.19VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"â
+declarationStringt<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">boardheight</mark> = 640;"
+isStaticfalse"
+accesspackage_private*boardheight2*
+intTYPE
+src\flappybird.java (À
+&flappybird?backgroundImage@11.10:11.25VARIABLE
+src\flappybird.java
+ ("
+isFinalfalse"
+typeImage"j
+declarationStringU<mark class="modifier"> </mark>Image <mark class="class-field">backgroundImage</mark>"
+isStaticfalse"
+accesspackage_private*backgroundImage2,
+ImageTYPE
+src\flappybird.java (	¬
+#flappybird?toppipeImage@12.10:12.22VARIABLE
+src\flappybird.java
+ ("
+isFinalfalse"
+typeImage"g
+declarationStringR<mark class="modifier"> </mark>Image <mark class="class-field">toppipeImage</mark>"
+isStaticfalse"
+accesspackage_private*toppipeImage2,
+ImageTYPE
+src\flappybird.java (	À
+&flappybird?bottompipeImage@13.10:13.25VARIABLE
+src\flappybird.java
+ ("
+isFinalfalse"
+typeImage"j
+declarationStringU<mark class="modifier"> </mark>Image <mark class="class-field">bottompipeImage</mark>"
+isStaticfalse"
+accesspackage_private*bottompipeImage2,
+ImageTYPE
+src\flappybird.java (	π
+ flappybird?birdImage@14.10:14.19VARIABLE
+src\flappybird.java
+ ("
+isFinalfalse"
+typeImage"d
+declarationStringO<mark class="modifier"> </mark>Image <mark class="class-field">birdImage</mark>"
+isStaticfalse"
+accesspackage_private*	birdImage2,
+ImageTYPE
+src\flappybird.java (	ö
+flappybird?pipex@17.8:17.13VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"ä
+declarationStringu<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">pipex</mark> = boardwidth;"
+isStaticfalse"
+accesspackage_private*pipex2*
+intTYPE
+src\flappybird.java (2E
+flappybird?boardwidth@7.8:7.18CALL
+src\flappybird.java ( 
+flappybird?pipey@18.8:18.13VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"Å
+declarationStringl<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">pipey</mark> = 0;"
+isStaticfalse"
+accesspackage_private*pipey2*
+intTYPE
+src\flappybird.java (◊
+flappybird?pipewidth@19.8:19.17VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"Ü
+declarationStringq<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">pipewidth</mark> = 64;"
+isStaticfalse"
+accesspackage_private*	pipewidth2*
+intTYPE
+src\flappybird.java (€
+ flappybird?pipeheight@20.8:20.18VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"à
+declarationStrings<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">pipeheight</mark> = 512;"
+isStaticfalse"
+accesspackage_private*
+pipeheight2*
+intTYPE
+src\flappybird.java (û
+flappybird?birdx@36.8:36.13VARIABLE
+src\flappybird.java$ $("
+isFinalfalse"
+typeint"é
+declarationStringy<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">birdx</mark> = boardwidth / 8;"
+isStaticfalse"
+accesspackage_private*birdx2*
+intTYPE
+src\flappybird.java$ $(2E
+flappybird?boardwidth@7.8:7.18CALL
+src\flappybird.java$ $(†
+flappybird?birdy@37.8:37.13VARIABLE
+src\flappybird.java% %("
+isFinalfalse"
+typeint"è
+declarationStringz<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">birdy</mark> = boardheight / 2;"
+isStaticfalse"
+accesspackage_private*birdy2*
+intTYPE
+src\flappybird.java% %(2F
+flappybird?boardheight@8.8:8.19CALL
+src\flappybird.java% %(◊
+flappybird?birdwidth@38.8:38.17VARIABLE
+src\flappybird.java& &("
+isFinalfalse"
+typeint"Ü
+declarationStringq<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">birdwidth</mark> = 34;"
+isStaticfalse"
+accesspackage_private*	birdwidth2*
+intTYPE
+src\flappybird.java& &(⁄
+ flappybird?birdheight@39.8:39.18VARIABLE
+src\flappybird.java' '("
+isFinalfalse"
+typeint"á
+declarationStringr<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">birdheight</mark> = 24;"
+isStaticfalse"
+accesspackage_private*
+birdheight2*
+intTYPE
+src\flappybird.java' '(±
+flappybird?bird@55.9:55.13VARIABLE
+src\flappybird.java7	 7("
+isFinalfalse"
+typeBird"^
+declarationStringI<mark class="modifier"> </mark>Bird <mark class="class-field">bird</mark>"
+isStaticfalse"
+accesspackage_private*bird26
+flappybird.BirdTYPE
+src\flappybird.java7 7(◊
+flappybird?velocityX@56.8:56.17VARIABLE
+src\flappybird.java8 8("
+isFinalfalse"
+typeint"Ü
+declarationStringq<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">velocityX</mark> = -3;"
+isStaticfalse"
+accesspackage_private*	velocityX2*
+intTYPE
+src\flappybird.java8 8(÷
+flappybird?velocityY@57.8:57.17VARIABLE
+src\flappybird.java9 9("
+isFinalfalse"
+typeint"Ö
+declarationStringp<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">velocityY</mark> = 0;"
+isStaticfalse"
+accesspackage_private*	velocityY2*
+intTYPE
+src\flappybird.java9 9(–
+flappybird?gravity@58.8:58.15VARIABLE
+src\flappybird.java: :("
+isFinalfalse"
+typeint"É
+declarationStringn<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">gravity</mark> = 1;"
+isStaticfalse"
+accesspackage_private*gravity2*
+intTYPE
+src\flappybird.java: :(ê
+flappybird?pipes@60.20:60.25VARIABLE
+src\flappybird.java< <("
+isFinalfalse"
+typeArrayList<Pipe>"j
+declarationStringU<mark class="modifier"> </mark>ArrayList<Pipe> <mark class="class-field">pipes</mark>"
+isStaticfalse"
+accesspackage_private*pipes2:
+java.util.ArrayListTYPE
+src\flappybird.java< <(2?
+flappybird.PipeTYPE_ARGUMENT
+src\flappybird.java< <(â
+flappybird?rand@61.11:61.15VARIABLE
+src\flappybird.java= =("
+isFinalfalse"
+typeRandom"p
+declarationString[<mark class="modifier"> </mark>Random <mark class="class-field">rand</mark> = new Random();"
+isStaticfalse"
+accesspackage_private*rand27
+java.util.RandomTYPE
+src\flappybird.java= =(
+2@
+java.util.Random.Random()CALL
+src\flappybird.java= =(∂
+flappybird?gameloop@63.10:63.18VARIABLE
+src\flappybird.java?
+ ?("
+isFinalfalse"
+typeTimer"c
+declarationStringN<mark class="modifier"> </mark>Timer <mark class="class-field">gameloop</mark>"
+isStaticfalse"
+accesspackage_private*gameloop2,
+TimerTYPE
+src\flappybird.java? ?(	À
+&flappybird?PlacePipesTimer@64.10:64.25VARIABLE
+src\flappybird.java@
+ @("
+isFinalfalse"
+typeTimer"j
+declarationStringU<mark class="modifier"> </mark>Timer <mark class="class-field">PlacePipesTimer</mark>"
+isStaticfalse"
+accesspackage_private*PlacePipesTimer2,
+TimerTYPE
+src\flappybird.java@ @(	‘
+flappybird?score@65.11:65.16VARIABLE
+src\flappybird.javaA A("
+isFinalfalse"
+typedouble"Ñ
+declarationStringo<mark class="modifier"> </mark><mark class="modifier">double</mark> <mark class="class-field">score</mark> = 0;"
+isStaticfalse"
+accesspackage_private*score2-
+doubleTYPE
+src\flappybird.javaA A(
+É
+flappybird?gameover@66.12:66.20VARIABLE
+src\flappybird.javaB B("
+isFinalfalse"
+typeboolean"´
+declarationStringï<mark class="modifier"> </mark><mark class="modifier">boolean</mark> <mark class="class-field">gameover</mark> = <mark class="modifier">false</mark>;"
+isStaticfalse"
+accesspackage_private*gameover2.
+booleanTYPE
+src\flappybird.javaB B(≤
+flappybird.PipeCLASS
+src\flappybird.java
+ ("
+package
+flappybird"
+isFinalfalse"
+inner classtrue"
+
+isAbstractfalse"\
+declarationStringG<mark class="modifier"> </mark><mark class="modifier">class </mark>Pipe"
+accesspackage_private*Pipe2I
+flappybird.Pipe.Pipe(Image)DECLARATION
+src\flappybird.java (2K
+flappybird.Pipe?x@23.12:23.13DECLARATION
+src\flappybird.java (2K
+flappybird.Pipe?y@24.12:24.13DECLARATION
+src\flappybird.java (2O
+!flappybird.Pipe?width@25.12:25.17DECLARATION
+src\flappybird.java (2P
+"flappybird.Pipe?height@26.12:26.18DECLARATION
+src\flappybird.java (2M
+flappybird.Pipe?img@27.14:27.17DECLARATION
+src\flappybird.java (2P
+"flappybird.Pipe?passed@28.16:28.22DECLARATION
+src\flappybird.java (Ã
+flappybird.Pipe.Pipe(Image)CONSTRUCTOR
+src\flappybird.java ("_
+declarationStringJ<mark class="modifier"> </mark><mark class="method">Pipe</mark>(Image img)*Pipe2F
+flappybird.Pipe.Pipe(Image)!imgCALL
+src\flappybird.java (2F
+flappybird.Pipe?img@27.14:27.17CALL
+src\flappybird.java (2K
+flappybird.Pipe.Pipe(Image)!img	PARAMETER
+src\flappybird.java (2=
+flappybird.PipeRETURN_TYPE
+src\flappybird.java (ø
+flappybird.Pipe.Pipe(Image)!img	PARAMETER
+src\flappybird.java ("
+typeImage"
+isFinalfalse"
+declarationString	Image img*img2,
+ImageTYPE
+src\flappybird.java (å
+flappybird.Pipe?x@23.12:23.13VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"Å
+declarationStringl<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">x</mark> = pipex;"
+isStaticfalse"
+accesspackage_private*x2*
+intTYPE
+src\flappybird.java (2B
+flappybird?pipex@17.8:17.13CALL
+src\flappybird.java (å
+flappybird.Pipe?y@24.12:24.13VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"Å
+declarationStringl<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">y</mark> = pipey;"
+isStaticfalse"
+accesspackage_private*y2*
+intTYPE
+src\flappybird.java (2B
+flappybird?pipey@18.8:18.13CALL
+src\flappybird.java (†
+!flappybird.Pipe?width@25.12:25.17VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"â
+declarationStringt<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">width</mark> = pipewidth;"
+isStaticfalse"
+accesspackage_private*width2*
+intTYPE
+src\flappybird.java (2F
+flappybird?pipewidth@19.8:19.17CALL
+src\flappybird.java (•
+"flappybird.Pipe?height@26.12:26.18VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeint"ã
+declarationStringv<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">height</mark> = pipeheight;"
+isStaticfalse"
+accesspackage_private*height2*
+intTYPE
+src\flappybird.java (2G
+ flappybird?pipeheight@20.8:20.18CALL
+src\flappybird.java (¨
+flappybird.Pipe?img@27.14:27.17VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeImage"^
+declarationStringI<mark class="modifier"> </mark>Image <mark class="class-field">img</mark>"
+isStaticfalse"
+accesspackage_private*img2,
+ImageTYPE
+src\flappybird.java (Ç
+"flappybird.Pipe?passed@28.16:28.22VARIABLE
+src\flappybird.java ("
+isFinalfalse"
+typeboolean"©
+declarationStringì<mark class="modifier"> </mark><mark class="modifier">boolean</mark> <mark class="class-field">passed</mark> = <mark class="modifier">false</mark>;"
+isStaticfalse"
+accesspackage_private*passed2.
+booleanTYPE
+src\flappybird.java (Ê
+flappybird.BirdCLASS
+src\flappybird.java)
+ )("
+package
+flappybird"
+isFinalfalse"
+inner classtrue"
+
+isAbstractfalse"\
+declarationStringG<mark class="modifier"> </mark><mark class="modifier">class </mark>Bird"
+accesspackage_private*Bird2I
+flappybird.Bird.Bird(Image)DECLARATION
+src\flappybird.java0 0(2K
+flappybird.Bird?x@42.12:42.13DECLARATION
+src\flappybird.java* *(2K
+flappybird.Bird?y@43.12:43.13DECLARATION
+src\flappybird.java+ +(2O
+!flappybird.Bird?width@44.12:44.17DECLARATION
+src\flappybird.java, ,(2P
+"flappybird.Bird?height@45.12:45.18DECLARATION
+src\flappybird.java- -(2S
+%flappybird.Bird?birdImage@46.14:46.23DECLARATION
+src\flappybird.java. .(“
+flappybird.Bird.Bird(Image)CONSTRUCTOR
+src\flappybird.java0 0("_
+declarationStringJ<mark class="modifier"> </mark><mark class="method">Bird</mark>(Image img)*Bird2L
+%flappybird.Bird?birdImage@46.14:46.23CALL
+src\flappybird.java1 1(2F
+flappybird.Bird.Bird(Image)!imgCALL
+src\flappybird.java1 1(2K
+flappybird.Bird.Bird(Image)!img	PARAMETER
+src\flappybird.java0 0(2=
+flappybird.BirdRETURN_TYPE
+src\flappybird.java0 0(ø
+flappybird.Bird.Bird(Image)!img	PARAMETER
+src\flappybird.java0 0("
+typeImage"
+isFinalfalse"
+declarationString	Image img*img2,
+ImageTYPE
+src\flappybird.java0 0(å
+flappybird.Bird?x@42.12:42.13VARIABLE
+src\flappybird.java* *("
+isFinalfalse"
+typeint"Å
+declarationStringl<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">x</mark> = birdx;"
+isStaticfalse"
+accesspackage_private*x2*
+intTYPE
+src\flappybird.java* *(2B
+flappybird?birdx@36.8:36.13CALL
+src\flappybird.java* *(å
+flappybird.Bird?y@43.12:43.13VARIABLE
+src\flappybird.java+ +("
+isFinalfalse"
+typeint"Å
+declarationStringl<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">y</mark> = birdy;"
+isStaticfalse"
+accesspackage_private*y2*
+intTYPE
+src\flappybird.java+ +(2B
+flappybird?birdy@37.8:37.13CALL
+src\flappybird.java+ +(†
+!flappybird.Bird?width@44.12:44.17VARIABLE
+src\flappybird.java, ,("
+isFinalfalse"
+typeint"â
+declarationStringt<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">width</mark> = birdwidth;"
+isStaticfalse"
+accesspackage_private*width2*
+intTYPE
+src\flappybird.java, ,(2F
+flappybird?birdwidth@38.8:38.17CALL
+src\flappybird.java, ,(•
+"flappybird.Bird?height@45.12:45.18VARIABLE
+src\flappybird.java- -("
+isFinalfalse"
+typeint"ã
+declarationStringv<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">height</mark> = birdheight;"
+isStaticfalse"
+accesspackage_private*height2*
+intTYPE
+src\flappybird.java- -(2G
+ flappybird?birdheight@39.8:39.18CALL
+src\flappybird.java- -(æ
+%flappybird.Bird?birdImage@46.14:46.23VARIABLE
+src\flappybird.java. .("
+isFinalfalse"
+typeImage"d
+declarationStringO<mark class="modifier"> </mark>Image <mark class="class-field">birdImage</mark>"
+isStaticfalse"
+accesspackage_private*	birdImage2,
+ImageTYPE
+src\flappybird.java. .(

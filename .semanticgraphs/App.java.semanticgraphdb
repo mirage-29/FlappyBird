@@ -1,0 +1,106 @@
+
+src\App.java¦
+AppCLASS
+src\App.java ("
+packageApp"
+isFinalfalse"
+inner classfalse"
+
+isAbstractfalse"a
+declarationStringL<mark class="modifier">public </mark><mark class="modifier">class </mark>App"
+accesspublic*App29
+App.main(String[])DECLARATION
+src\App.java (Á
+App.main(String[])METHOD
+src\App.java ("
+isFinalfalse"ÿ
+declarationStringé<mark class="modifier">public </mark><mark class="modifier">static </mark><mark class="modifier">void</mark> <mark class="method">main</mark>(String[] args)<mark class="modifier"> <mark class="modifier">throws</mark> </mark>Exception"
+isStatictrue"
+accesspublic"
+
+isAbstractfalse"
+typevoid*main27
+flappybird.flappybird()CALL
+src\App.java ((2B
+"App.main(String[])?frame@7.15:7.20CALL
+src\App.java	 	(2B
+"App.main(String[])?frame@7.15:7.20CALL
+src\App.java
+ 
+(2B
+"App.main(String[])?frame@7.15:7.20CALL
+src\App.java (2B
+"App.main(String[])?frame@7.15:7.20CALL
+src\App.java (2G
+'App.main(String[])?boardwidth@4.12:4.22CALL
+src\App.java ( 2H
+(App.main(String[])?boardheight@5.12:5.23CALL
+src\App.java" (-2B
+"App.main(String[])?frame@7.15:7.20CALL
+src\App.java (2C
+#App.main(String[])?game@13.19:13.23CALL
+src\App.java (2B
+"App.main(String[])?frame@7.15:7.20CALL
+src\App.java (2B
+"App.main(String[])?frame@7.15:7.20CALL
+src\App.java (2G
+'App.main(String[])?boardwidth@4.12:4.22CALL
+src\App.java ((2H
+(App.main(String[])?boardheight@5.12:5.23CALL
+src\App.java* (52C
+#App.main(String[])?game@13.19:13.23CALL
+src\App.java (2B
+"App.main(String[])?frame@7.15:7.20CALL
+src\App.java	 (2<
+App.main(String[])!args	PARAMETER
+src\App.java% ()2N
+'App.main(String[])?boardwidth@4.12:4.22DECLARATION
+src\App.java (2O
+(App.main(String[])?boardheight@5.12:5.23DECLARATION
+src\App.java (2I
+"App.main(String[])?frame@7.15:7.20DECLARATION
+src\App.java (2J
+#App.main(String[])?game@13.19:13.23DECLARATION
+src\App.java (2+
+voidRETURN_TYPE
+src\App.java (¥
+'App.main(String[])?boardwidth@4.12:4.22VARIABLE
+src\App.java ("
+typeint"
+isFinalfalse"‡
+declarationStringr<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">boardwidth</mark> = 360*
+boardwidth2#
+intTYPE
+src\App.java (¨
+(App.main(String[])?boardheight@5.12:5.23VARIABLE
+src\App.java ("
+typeint"
+isFinalfalse"ˆ
+declarationStrings<mark class="modifier"> </mark><mark class="modifier">int</mark> <mark class="class-field">boardheight</mark> = 640*boardheight2#
+intTYPE
+src\App.java (–
+"App.main(String[])?frame@7.15:7.20VARIABLE
+src\App.java ("
+typeJFrame"
+isFinalfalse"}
+declarationStringh<mark class="modifier"> </mark>JFrame <mark class="class-field">frame</mark> = new JFrame("Flappy Bird")*frame2&
+JFrameTYPE
+src\App.java (Ñ
+#App.main(String[])?game@13.19:13.23VARIABLE
+src\App.java ("
+type
+flappybird"
+isFinalfalse"w
+declarationStringb<mark class="modifier"> </mark>flappybird <mark class="class-field">game</mark> = new flappybird()*game2*
+
+flappybirdTYPE
+src\App.java (27
+flappybird.flappybird()CALL
+src\App.java ((´
+App.main(String[])!args	PARAMETER
+src\App.java% ()"
+typeString[]"
+isFinalfalse""
+declarationStringString[] args*args2(
+String[]TYPE
+src\App.java ($

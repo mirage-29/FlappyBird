@@ -1,9 +1,8 @@
 import java.awt.*;
-import java.awt.RenderingHints.Key;
 import java.awt.event.*;
-import javax.swing.*;
 import java.util.ArrayList;
 import java.util.Random;
+import javax.swing.*;
 
 public class flappybird extends JPanel implements ActionListener, KeyListener {
     int boardwidth = 360;
@@ -77,7 +76,7 @@ public class flappybird extends JPanel implements ActionListener, KeyListener {
         backgroundImage = new ImageIcon(getClass().getResource("/flappybirdbg.png")).getImage();
         toppipeImage = new ImageIcon(getClass().getResource("/toppipe.png")).getImage();
         bottompipeImage = new ImageIcon(getClass().getResource("/bottompipe.png")).getImage();
-        birdImage = new ImageIcon(getClass().getResource("/flappybird.png")).getImage();
+        birdImage = new ImageIcon(getClass().getResource("/bird.jpg")).getImage();
 
         // Bird
         bird = new Bird(birdImage);
